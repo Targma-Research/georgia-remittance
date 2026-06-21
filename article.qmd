@@ -1,0 +1,51 @@
+---
+title: "Remittances as a Structural Feature of Georgia’s Economy"
+subtitle: "A Macroeconomic Perspective Using Public Data"
+author: "Juan"
+date: last-modified
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    code-fold: true
+    code-tools: true
+---
+
+## Introduction
+
+Remittances represent a significant source of external income for Georgia. This article examines their role as a structural feature of the Georgian economy by analyzing their size, long-term trends, and importance relative to other major external inflows.
+
+## Research Questions
+
+- How large are remittance inflows to Georgia in absolute terms and as a percentage of GDP?
+- How have remittance flows evolved over the past 10–15 years?
+- How do remittances compare in scale to exports of goods and services, foreign direct investment (FDI), and tourism receipts?
+- What does this reveal about the structure of Georgia’s external accounts?
+
+## Data Sources
+
+This analysis draws on publicly available data from:
+
+- World Bank Open Data
+- National Bank of Georgia (NBG)
+- National Statistics Office of Georgia (Geostat)
+
+## Size and Trends of Remittances
+
+*Charts and analysis of remittance inflows over time will be added here.*
+
+## Comparison with Other External Inflows
+
+*Comparison of remittances against exports, FDI, and tourism will go here.*
+
+## Key Observations
+
+*Summary of main findings.*
+
+## Discussion
+
+What does the relative size and stability of remittances tell us about Georgia’s economic structure and external dependency?
+
+## Conclusion
+
+Summary of findings and possible directions for further research.

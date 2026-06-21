@@ -1,0 +1,9 @@
+project:
+  title: "Georgia Remittances Analysis"
+  render:
+    - article.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css   # we can add later if needed
